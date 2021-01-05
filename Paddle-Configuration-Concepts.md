@@ -1,7 +1,7 @@
 # Overview
-The Paddle of Theseus holds up to seven configurations, one for each color expressed on the RGB Illuminated Rotary Encoder. While the paddle is running in instrument mode, all enabled configurations can be toggled by pressing in the rotary encoder; only one configuration can be enabled at a time. Each configuration holds a different set of the options provided in the [Configuration Options](https://github.com/ChaseStewart/Paddle-of-Theseus/wiki) below.
+The Paddle of Theseus holds up to seven configurations, one for each color expressed on the RGB Illuminated Rotary Encoder. While the paddle is running in instrument mode, all enabled configurations can be toggled by pressing in the rotary encoder; only one configuration can be enabled at a time. Each configuration holds a different set of the options provided in the [Configuration Options](https://github.com/ChaseStewart/Paddle-of-Theseus/wiki/Paddle-Configuration-Concepts/#Configuration-Options) below.
 
-This page is solely concerned with providing a model of the saved configuration system, the user guide for the [Configuration Tool](https://github.com/ChaseStewart/Paddle-of-Theseus/wiki) is on a separate page.
+This page is solely concerned with providing a model of the saved configuration system, the user guide for the [Configuration Mode](https://github.com/ChaseStewart/Paddle-of-Theseus/wiki/Configuration-Mode) is on a separate page.
 
 ## Configuration Options
 The totality of configuration options and their data types are listed below. Each configuration out of the total `["GREEN", "CYAN", "BLUE", "PURPLE", "RED", "YELLOW", WHITE]` holds a copy of the same fields enumerated in "GREEN" below.
@@ -43,7 +43,7 @@ The totality of configuration options and their data types are listed below. Eac
    }
 ]
 ```
-### More Information for each 
+### Detailed Descriptions
 * **Enabled** - `True` == this configuration can be selected, else if `False`, this configuration cannot be selected during Instrument Mode, and will be skipped.
 * **Scale** - the root of the scale for this configuration, only one can be selected. Allowable options are `{"A, "A#", "B", "C", "C#", "D", "D#", "E", "F", "F#", "G", "G#"}`. These these values correspond to MIDI notes in range `[24-36]`, where `"A"==24`, `"A#"==25`, `"B"==26`, etc.
 * **Mode** - the musical Mode to go with the key, only one can be selected. Allowable options are `{"MAJOR", "MINOR", "MIXOLYTIAN", "DORIAN"}`. These control the half- and whole- steps taken to progress through the MIDI scale from the root note.
@@ -113,5 +113,5 @@ WHITE:
   MIDI CC channel: 16
 ```
 
-## Configuration Menu
-The _Configuration Menu_ is a tool built into the program running on the Paddle that allows the user to change these settings. Configuration changes are saved in EEPROM and will persist across reboots and through connecting/disconnecting power.
+## Configuration Mode
+In order to change these settings, please see the [Configuration Mode](https://github.com/ChaseStewart/Paddle-of-Theseus/wiki/Configuration-Mode) page.
