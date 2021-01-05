@@ -1,12 +1,12 @@
 # Configuration Mode
-The `Configuration Mode` is a piece of software within the Paddle that allows the user to enable, disable, and edit any/all of the 7 stored configurations described in [Paddle Configuration Concepts](https://github.com/ChaseStewart/Paddle-of-Theseus/wiki/Paddle+Configuration+Concepts).
+The `Configuration Mode` is a piece of software within the Paddle that allows the user to enable, disable, and edit any/all of the 7 stored configurations.
 
 This page provides instructions for entering Configuration Mode, choosing settings in configuration Mode, reverting to default settings, and returning to Instrument mode. For more details about the configuration options and their meanings, please reference [Paddle Configuration Concepts](https://github.com/ChaseStewart/Paddle-of-Theseus/wiki/Paddle+Configuration+Concepts).
 
 # Entering Configuration Mode
 To enter Configuration Mode, hold all four touch buttons for more than seven seconds and then push in the rotary encoder. The encoder should change from the color for the current config to instead flash green and yellow about 4 times. The encoder color should briefly go off as the microcontroller reboots, and then again it should flash green and yellow repeatedly until the user starts a serial connection. 
 
-TODO ADD PICTURE
+**TODO ADD PICTURE**
 
 ## Starting a Serial Connection
 Once the paddle is indicating that it is waiting for a serial connection (by flashing green and yellow endlessly), a user should be able to start up a serial connection to interact with the paddle. This connection will use the same USB-Micro cable that has been powering the board up to this point.
@@ -34,7 +34,7 @@ You can now type into the PuTTY Window using your keyboard. The next thing you m
 
 The usage text displayed below tells you all the commands you can run in the Configuration Menu. Just like you did with `"help"`, you can enter a command by typing in the text on the left of the vertical bar, such as `"about", "all_config", "defaults", "exit", and "help"`, and then hitting `Enter` to send the command to the Paddle. The paddle should then tell you via text whether there was an error or whether it applied your command. For commands that need settings, such as `"enable", "color", "root", "mode", "offset1", "offset2", "offset3"`, enter `command=<value>`. If <value> is a number, enter a whole number directly after the equals sign, such as `offset1=3`. Otherwise, if <value> is text, enter one of the acceptable words for that command in ALLCAPS directly after the equals sign, such as `color=YELLOW`.
 
-More information on all of the commands follows the listing of the commands starting just below. For more technical details about what the configuration options mean, as well as which options are available for each command, again please reference [Paddle Configuration Concepts](https://github.com/ChaseStewart/Paddle-of-Theseus/wiki/Paddle+Configuration+Concepts).
+More information on all of the commands follows the listing of the commands starting just below. For more technical details about what the configuration options mean, as well as which options are available for each command, again please reference [Paddle Configuration Concepts](https://github.com/ChaseStewart/Paddle-of-Theseus/wiki/Paddle+Configuration+Concepts/#Detailed-Descriptions).
 ```
 #Paddle User Commands:
 #       about      | get information about the paddle, format is `about`
@@ -79,4 +79,4 @@ Paddle>
 To exit Configuration Mode, you can type the `exit` command, or unplug the USB-Micro cable. As mentioned, configuration changes are saved right at the point that they are changed. **Do NOT do this right while submitting commands to the menu**.
 
 # Quirks, Gotchas, and Observations
-* The backspace key does NOT currently work with the Configuration Menu, despite appearing that it will. If you mis-type, you need to re-enter the full command. 
+* The backspace key does NOT currently work with the Configuration Menu, despite appearing that it will. If you mis-type, you need to re-enter the full command, no matter what backspace seems to do.
