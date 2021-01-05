@@ -24,8 +24,9 @@ TODO
 ## Interacting with the Menu
 After connecting, the Configuration Mode Menu presents users with the following prompt.
 ```
-Paddle of Theseus Config: Type 'help' to get help
-For all commands that take values, type command=VALUE and then `Enter`
+*** Paddle of Theseus Configuration Mode, Version 0.10.0 ***
+Usage: Type "help" and then `Enter` key to get help
+For all commands that take values, type "command=VALUE" and then `Enter` key
 Paddle>
 ```
 You can now type into the PuTTY Window using your keyboard. The next thing you may wish to do is to type `"help"` followed by the `Enter` key. If you do this at any time, you can see the usage text below.
