@@ -4,6 +4,7 @@ _"A skeuomorphic MIDI instrument with the affordances of a fretless bass with a 
 ## Creators
 * [Chase E Stewart](https://chasestewart.co) for [Hidden Layer Design](https://hiddenlayerdesign.com): Electronics, Software, Electrical Prototyping, Algorithms
 * Eric Atencio: Mechanical design and prototyping, instrument body prototyping
+
 Special Thanks
 * Spencer Arrasmith
 * Luke Padilla
