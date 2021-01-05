@@ -1,0 +1,22 @@
+# Instrument Mode
+The Paddle-of-Theseus's main mode of operation is the one in which it runs as a MIDI instrument, sensing inputs from the user and translating them into MIDI messages to go through the USB to a connected MIDI sink. This mode of operation begins immediately when the Paddle is plugged into power, unless the [gesture for entering Configuration Mode](https://github.com/ChaseStewart/Paddle-of-Theseus/wiki/Configuration-Mode#entering-configuration-mode) was entered immediately prior to the paddle rebooting itself or losing power.
+
+## Playing Notes
+There are four capacitive touch buttons on the Paddle- with your dominant hand near the buttons and your non-dominant hand holding the neck of the paddle, button0 is the button under your pinky, while button3 is the one under your pointer finger. button0 always plays the lowest note of the four buttons. The number of steps in the scale between button0 and all others is part of the configuration and is editable by the user using [Configuration Mode](https://github.com/ChaseStewart/Paddle-of-Theseus/wiki/Configuration-Mode). In most configurations of the paddle, pressing multiple buttons simultaneously will generate a chord (which type of chord is up to the combination of configuration/buttons). Each button manages a separate note simultaneously, and up to all four buttons may be pressed at once. A note is started only when a button is pressed, and holding down buttons has no effect (except for [entering configuration mode](https://github.com/ChaseStewart/Paddle-of-Theseus/wiki/Configuration-Mode#entering-configuration-mode)). To change the pitch of button0 (and thus relatively change the pitch for all four buttons), see the section below.
+
+## Changing Pitch
+To change the pitch for newly-played notes, one must squeeze the sensor strip that goes down the front-center of the neck, in a facsimile of fretting a guitar neck. The sensor strip can be thought of as a one-dimensional line of values determined by where you squeeze. To increase the pitch, squeeze nearer to the body of the Paddle. Likewise, to decrease the pitch, squeeze a position farther from the body of the Paddle and closer to the instrument head. To get the lowest possible noise from the paddle, do not squeeze the strip at all. Only one value is recorded from the strip at a time, and managing to squeeze two positions simultaneously results in undefined behavior.
+
+**ALSO:** Changing pitch only works for newly-played notes.. If one plays a note, and then changes pitch by moving ones squeezed position along the neck or adding/removing pressure from the neck, there will be no effect on notes already being played.
+
+## Controlling Volume
+To control volume, rotate the large black (non-illuminated) volume knob. Clockwise rotation increases volume, while counter-clockwise rotation decreases volume ( this works for both right- and left-handed people).
+
+## Vibrato (Whammy Bar)
+The Paddle can create a ["Whammy Bar" effect](https://en.wikipedia.org/wiki/Vibrato_systems_for_guitar) by detuning all playing notes equally according to input from the user that closely resembles bending the arm of a whammy bar. The user holds their hand flat above the two holes opposite the fretboard, then brings their hand down towards the board to detune the pitch, and then back up to restore the pitch. Pitch bending happens on all currently playing notes, as long as one note is playing- the user does not need to start a new note to hear this effect. **Note: In order to support this effect, a MIDI sink must support the Pitch Bend (0xE) message. Notably, [midi.city](https://midi.city) does not support this.**
+
+## Changing MIDI control value.
+Just like controlling volume, rotating the illuminated rotary encoder clockwise increases the MIDI control value, whereas rotating counter-clockwise decreases the MIDI control value. Selecting the actual MIDI control index (as opposed to changing its value) must be done in the Configuration Menu.
+
+## Left-Handed Mode
+An accelerometer in the Paddle determines at all times whether the paddle is being held in a left- or right-handed position (assuming similar fretting/strumming hands as a guitar). If the handedness changes, the paddle instantly modifies its logic as to which button is button0 and which way the volume knob should turn so that left-handed operation feels identical to right-handed operation.
