@@ -1,0 +1,14 @@
+## Glossary
+* [Affordances](https://en.wikipedia.org/wiki/Affordance) - As appropriated by Don Norman for _The Design of Everyday Things_, The "action possibilities" of an object. For example, a door can be "opened" and "closed", a guitar can be "fretted" and "strummed", a volume knob can be "rotated". The paddle uses unrelated sensors to mimic the affordances of a guitar (or more specifically a fretless bass with a whammy bar). 
+* [Configuration Mode](https://github.com/ChaseStewart/Paddle-of-Theseus/wiki/Configuration-Mode) - A mode that allows the user to edit configurations to their preferences. These settings are saved, and the user's latest changes are reflected in the way the instrument is configured in Instrument Mode.
+* [DAW (Digital Audio Workstation)](https://en.wikipedia.org/wiki/Digital_audio_workstation) - a program or piece of hardware specialized towards the production of music. 
+* Mode of Operation - One of the ways you can interact with the paddle. The two modes of operation are Instrument Mode and Configuration Mode, and the paddle is always in one or the other of these modes.
+* [Instrument Mode](https://github.com/ChaseStewart/Paddle-of-Theseus/wiki/Instrument-Mode) - The standard mode of the paddle, wherein the user plays the instrument to generate MIDI messages to send to the MIDI sink.
+* [MIDI (Music Instrument Digital Interface)](https://www.midi.org/) A digital music protocol that standardizes music-related messages to/from keyboards, instruments, interfaces, and DAWs no matter the company or creator.
+* MIDI sink - any running software that accepts MIDI input- this could be a DAW , another MIDI-enabled instrument or keyboard, or an interface.
+* [Skeuomorph](https://en.wikipedia.org/wiki/Skeuomorph) - Per Wikipedia, "a physical ornament or design on an object made to resemble another material or technique"
+* Paddle of Theseus (or "Paddle") - this project.
+* User - the person interacting with the Paddle.
+* [Vibrato System](https://en.wikipedia.org/wiki/Vibrato_systems_for_guitar) - Another name for a Whammy Bar, which allows for temporary decreasing (and increasing in some systems) the pitch of vibrating strings by depressing a lever arm coming out from the guitar. 
+* Serial Connection - A virtual connection between two controllers (such as the Paddle and your Computer, via USB-port) allowing for them to exchange information. Not every USB connection provides a serial connection.
+* Sensor - A device that converts inputs to electrical signals. Sensors provide the affordances that the user has to create signals to send to the MIDI sink. Essentially, playing the Paddle is interacting with the various sensors.
