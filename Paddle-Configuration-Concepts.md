@@ -46,7 +46,7 @@ The totality of configuration options and their data types are listed below. Eac
 ### Detailed Descriptions
 * **Enabled** - `True` == this configuration can be selected, else if `False`, this configuration cannot be selected during Instrument Mode, and will be skipped.
 * **Scale** - the root of the scale for this configuration, only one can be selected. Allowable options are `{"A, "A#", "B", "C", "C#", "D", "D#", "E", "F", "F#", "G", "G#"}`. These these values correspond to MIDI notes in range `[24-36]`, where `"A"==24`, `"A#"==25`, `"B"==26`, etc.
-* **Mode** - the musical Mode to go with the key, only one can be selected. Allowable options are `{"MAJOR", "MINOR", "MIXOLYTIAN", "DORIAN"}`. These control the half- and whole- steps taken to progress through the MIDI scale from the root note.
+* **Mode** - the musical Mode to go with the key, only one can be selected. Allowable options are `{"MAJOR", "MINOR", "MIXOLYDIAN", "DORIAN"}`. These control the half- and whole- steps taken to progress through the MIDI scale from the root note.
 * **Offset1** - The number of steps *in the scale* between button0 and button1.
 * **Offset2** - The number of steps *in the scale* between button0 and button2.
 * **Offset3** - The number of steps *in the scale* between button0 and button3.
@@ -90,7 +90,7 @@ PURPLE:
 RED:
   Enabled: True
   Scale: E
-  Mode: MIXOLYTIAN
+  Mode: MIXOLYDIAN
   Button1Offset: 4
   Button2Offset: 5
   Button3Offset: 7
